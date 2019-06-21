@@ -10,4 +10,12 @@ Dubbo 缺省协议，采用单一长连接和 NIO 异步通讯，适合于小数
 #### 限制
 
 
+1.2 hessian
+
+
+1.3 rmi
+1.4 http
+
+## 2 registery
+
 
