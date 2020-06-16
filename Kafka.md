@@ -28,7 +28,7 @@ Kafka 实践日记
 
 
 
-Kafka Use Cases Reading Notes
+### Kafka Use Cases Reading Notes
 
 https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying
 
